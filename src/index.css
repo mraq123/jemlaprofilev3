@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #FFFFFF;
+    color: #1E293B;
+  }
+}
+
+.hero-gradient {
+  background: linear-gradient(
+    90deg,
+    rgba(15, 41, 66, 0.92) 0%,
+    rgba(15, 41, 66, 0.76) 55%,
+    rgba(15, 41, 66, 0.42) 100%
+  );
+}
